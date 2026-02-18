@@ -13,8 +13,8 @@ MLFQ–MoQ 스케줄러를 요구사항 중심의 소프트웨어 개발 관점�
 
 **Key Concept**
 
-- MLFQ(Multi-Level Feedback Queue): 다단계 피드백 큐를 통한 공정성 및 우선순위 스케줄링
-- MoQ(Monopoly Queue): 사용자/시스템의 요청에 따라 CPU 자원을 독점적으로 사용하는 스케줄링
+- **MLFQ(Multi-Level Feedback Queue):** 다단계 피드백 큐를 통한 공정성 및 우선순위 스케줄링
+- **MoQ(Monopoly Queue):** 사용자/시스템의 요청에 따라 CPU 자원을 독점적으로 사용하는 스케줄링
 
 ## Quick Start
 
@@ -58,18 +58,22 @@ TBD
 
 ```
 - main        : 안정 브랜치(빌드 및 기본 테스트 통과 기준)
-
 - feat/<topic>: 기능 추가/리팩토링 단위 브랜치  
-  - 예: `feat/ears-requirements`, `feat/fsm-transition-table`, `feat/test-suite`
-
 - fix/<issue> : 버그 대응 브랜치  
-  - 예: `fix/moq-switching`, `fix/boosting-condition`
-
 - docs/<topic>: 문서 업데이트 브랜치
-  - 예: `docs/wiki-structure`
 ```
 
-**작업 흐름:**
+**작성 예시**
+
+```
+- feat : 'feat/ears-requirements', 'feat/fsm-transition-table', 'feat/test-suite'
+- fix  : 'fix/moq-switching', 'fix/boosting-condition'
+- docs : 'docs/wiki-structure'
+```
+
+
+
+**작업 흐름**
 
 1) `feat/*` 또는 `fix/*`에서 작업  
 2) 빌드, 정적 분석, 기본 테스트 통과 확인  
@@ -81,11 +85,11 @@ TBD
 - 가능한 작은 단위로 자주 커밋
 - 커밋 메시지는 변경 의도가 드러나게 작성
 
-**권장 형식:**
+**권장 형식**
 
 - `<type>: <summary> (REQ-xx, TC-xx)`
 
-**`type` 예시:**
+**`type` 예시**
 
 ```
 - feat     : 기능 추가/동작 변경
@@ -96,12 +100,12 @@ TBD
 - chore    : 스크립트/설정 변경
 ```
 
-**작성 예시**:
+**작성 예시**
 
 ```
-- docs: add EARS requirements (REQ-01~REQ-12)
-- refactor: simplify MLFQ transitions (REQ-06, REQ-08)
-- test: add MoQ transition test (TC-09)
-- fix: prevent MoQ tasks from being moved by MLFQ (REQ-04)
+- docs     : EARS 요구사항 추가 (REQ-01~REQ-12)
+- refactor : MLFQ 전이 단순화 (REQ-06, REQ-08)
+- test     : MoQ 전이 테스트 추가 (TC-09)
+- fix      : MLFQ-MoQ 간 전이 버그 수정 (REQ-04)
 ```
 
