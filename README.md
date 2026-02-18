@@ -57,10 +57,10 @@ TBD
 ### Branch Strategy
 
 ```
-- main        : 안정 브랜치(빌드 및 기본 테스트 통과 기준)
-- feat/<topic>: 기능 추가/리팩토링 단위 브랜치  
-- fix/<issue> : 버그 대응 브랜치  
-- docs/<topic>: 문서 업데이트 브랜치
+- main         : 안정 브랜치(빌드 및 기본 테스트 통과 기준)
+- feat/<topic> : 기능 추가/리팩토링 단위 브랜치  
+- fix/<issue>  : 버그 대응 브랜치  
+- docs/<topic> : 문서 업데이트 브랜치
 ```
 
 **작성 예시**
