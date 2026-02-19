@@ -24,7 +24,7 @@ make fs.img
 
 ### Run
 ```bash
-CPUS=4 ./boot.sh
+CPUS=4 ./scripts/boot.sh
 ```
 
 ### Test
