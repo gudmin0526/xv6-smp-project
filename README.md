@@ -18,8 +18,8 @@
 ## Quick Start
 ### Build
 ```bash
-make xv6.img
-make fs.img
+make -C kernel xv6.img
+make -C kernel fs.img
 ```
 
 ### Run
