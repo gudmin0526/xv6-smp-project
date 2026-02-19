@@ -53,6 +53,8 @@ CPUS=4 ./boot.sh
 - feat/<topic> : 기능 추가/리팩토링 단위 브랜치  
 - fix/<issue>  : 버그 대응 브랜치  
 - docs/<topic> : 문서 업데이트 브랜치
+- chore/<topic>: 스크립트/빌드/실행 환경/설정 변경 브랜치
+- test/<topic> : 테스트/벤치/스트레스 관련 브랜치
 ```
 
 **작성 예시**
